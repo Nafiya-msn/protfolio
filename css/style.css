@@ -204,19 +204,9 @@ body {
 }
 
 @keyframes float {
-
-    0%,
-    100% {
-        transform: translate(0, 0) scale(1);
-    }
-
-    33% {
-        transform: translate(50px, -50px) scale(1.1);
-    }
-
-    66% {
-        transform: translate(-30px, 30px) scale(0.9);
-    }
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    33% { transform: translate(50px, -50px) scale(1.1); }
+    66% { transform: translate(-30px, 30px) scale(0.9); }
 }
 
 .hero-content {
@@ -254,15 +244,8 @@ body {
 }
 
 @keyframes gradientShift {
-
-    0%,
-    100% {
-        background-position: 0% 50%;
-    }
-
-    50% {
-        background-position: 100% 50%;
-    }
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
 }
 
 .hero-role {
@@ -279,16 +262,8 @@ body {
 }
 
 @keyframes blink {
-
-    0%,
-    50% {
-        opacity: 1;
-    }
-
-    51%,
-    100% {
-        opacity: 0;
-    }
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0; }
 }
 
 .hero-description {
@@ -402,15 +377,8 @@ body {
 }
 
 @keyframes float {
-
-    0%,
-    100% {
-        transform: translateY(0px);
-    }
-
-    50% {
-        transform: translateY(-20px);
-    }
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
 }
 
 /* Rotating Tech Ring */
@@ -427,9 +395,7 @@ body {
 }
 
 @keyframes rotate {
-    to {
-        transform: translate(-50%, -50%) rotate(360deg);
-    }
+    to { transform: translate(-50%, -50%) rotate(360deg); }
 }
 
 .tech-icon {
@@ -489,15 +455,8 @@ body {
 }
 
 @keyframes shimmer {
-
-    0%,
-    100% {
-        opacity: 0.5;
-    }
-
-    50% {
-        opacity: 1;
-    }
+    0%, 100% { opacity: 0.5; }
+    50% { opacity: 1; }
 }
 
 .code-editor {
@@ -522,17 +481,9 @@ body {
     border-radius: 50%;
 }
 
-.dot.red {
-    background: #EF4444;
-}
-
-.dot.yellow {
-    background: #F59E0B;
-}
-
-.dot.green {
-    background: #10B981;
-}
+.dot.red { background: #EF4444; }
+.dot.yellow { background: #F59E0B; }
+.dot.green { background: #10B981; }
 
 .code-content {
     color: var(--text-secondary);
@@ -543,13 +494,8 @@ body {
     margin: 2px 0;
 }
 
-.keyword {
-    color: var(--accent);
-}
-
-.string {
-    color: var(--primary);
-}
+.keyword { color: var(--accent); }
+.string { color: var(--primary); }
 
 .laptop-base {
     width: 120%;
@@ -606,15 +552,8 @@ body {
 }
 
 @keyframes floatCard {
-
-    0%,
-    100% {
-        transform: translateY(0px);
-    }
-
-    50% {
-        transform: translateY(-15px);
-    }
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
 }
 
 /* ============================================
@@ -700,13 +639,8 @@ section {
 }
 
 @keyframes orbit {
-    from {
-        transform: translate(-50%, -50%) rotate(0deg);
-    }
-
-    to {
-        transform: translate(-50%, -50%) rotate(360deg);
-    }
+    from { transform: translate(-50%, -50%) rotate(0deg); }
+    to { transform: translate(-50%, -50%) rotate(360deg); }
 }
 
 /* Floating Particles */
@@ -760,17 +694,8 @@ section {
 }
 
 @keyframes particleFloat {
-
-    0%,
-    100% {
-        transform: translateY(0) scale(1);
-        opacity: 0.5;
-    }
-
-    50% {
-        transform: translateY(-20px) scale(1.5);
-        opacity: 1;
-    }
+    0%, 100% { transform: translateY(0) scale(1); opacity: 0.5; }
+    50% { transform: translateY(-20px) scale(1.5); opacity: 1; }
 }
 
 .profile-img {
@@ -787,13 +712,10 @@ section {
 }
 
 @keyframes glowPulse {
-
-    0%,
-    100% {
+    0%, 100% { 
         box-shadow: 0 0 40px rgba(56, 189, 248, 0.6), 0 0 80px rgba(139, 92, 246, 0.4);
     }
-
-    50% {
+    50% { 
         box-shadow: 0 0 50px rgba(56, 189, 248, 0.8), 0 0 100px rgba(139, 92, 246, 0.6);
     }
 }
@@ -1753,15 +1675,8 @@ section {
 }
 
 @keyframes heartbeat {
-
-    0%,
-    100% {
-        transform: scale(1);
-    }
-
-    50% {
-        transform: scale(1.2);
-    }
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
 }
 
 /* ============================================
@@ -1996,11 +1911,11 @@ section {
     .projects-grid .row {
         grid-template-columns: 1fr;
     }
-
+    
     .project-card-title {
         font-size: 1.2rem;
     }
-
+    
     .project-card-description {
         font-size: 0.9rem;
     }
