@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nafiya - Full Stack Developer Portfolio. Building modern web experiences with React, Node.js, Express.js, and MongoDB.">
+    <meta name="keywords" content="Full Stack Developer, Web Developer, React, Node.js, MERN Stack, Portfolio">
+    <meta name="author" content="Nafiya">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Nafiya - Full Stack Developer">
+    <meta property="og:description" content="Aspiring Full Stack Developer from Kerala, India. Building modern web experiences.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nafi-dev-portfolio.com">
+    
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nafiya - Full Stack Developer">
+    <meta name="twitter:description" content="Aspiring Full Stack Developer from Kerala, India.">
+    
+    <title>Nafiya | Full Stack Developer | NAFI DEV</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <span class="brand-text">NAFI</span><span class="brand-accent">DEV</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#education">Education</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#resume">Resume</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-bg-blobs">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
+        </div>
+        
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-7 hero-content">
+                    <div class="hero-text">
+                        <p class="hero-greeting reveal">Hello, I'm</p>
+                        <h1 class="hero-name reveal">
+                            <span class="gradient-text">Nafiya</span>
+                        </h1>
+                        <h2 class="hero-role reveal">
+                            <span id="typing-text"></span>
+                            <span class="typing-cursor">|</span>
+                        </h2>
+                        <p class="hero-description reveal">
+                            Passionate developer focused on building responsive web applications and modern digital experiences.
+                        </p>
+                        <div class="hero-buttons reveal">
+                            <a href="#projects" class="btn btn-primary-custom">
+                                <i class="fas fa-code me-2"></i>View Projects
+                            </a>
+                            <a href="assets/resume.pdf" download="Nafiya_Resume.pdf" class="btn btn-outline-custom">
+                                <i class="fas fa-download me-2"></i>Download Resume
+                            </a>
+                            <a href="#contact" class="btn btn-accent-custom">
+                                <i class="fas fa-envelope me-2"></i>Contact Me
+                            </a>
+                        </div>
+                        <div class="hero-social reveal">
+                            <a href="https://github.com/Nafiya-msn" target="_blank" rel="noopener noreferrer" class="social-icon">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/nafiya-nafi-8144b1383" target="_blank" rel="noopener noreferrer" class="social-icon">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="mailto:nafianas98@gmail.com" class="social-icon">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 hero-image">
+                    <div class="hero-illustration" id="heroIllustration">
+                        <!-- Rotating Tech Ring -->
+                        <div class="tech-ring">
+                            <div class="tech-icon" style="--i: 0;"><i class="fab fa-react"></i></div>
+                            <div class="tech-icon" style="--i: 1;"><i class="fab fa-js"></i></div>
+                            <div class="tech-icon" style="--i: 2;"><i class="fab fa-node-js"></i></div>
+                            <div class="tech-icon" style="--i: 3;"><i class="fas fa-leaf"></i></div>
+                            <div class="tech-icon" style="--i: 4;"><i class="fab fa-html5"></i></div>
+                            <div class="tech-icon" style="--i: 5;"><i class="fab fa-css3-alt"></i></div>
+                        </div>
+
+                        <!-- Main Developer Illustration -->
+                        <div class="developer-workspace">
+                            <div class="laptop-mockup">
+                                <div class="laptop-screen">
+                                    <div class="code-editor">
+                                        <div class="editor-header">
+                                            <span class="dot red"></span>
+                                            <span class="dot yellow"></span>
+                                            <span class="dot green"></span>
+                                        </div>
+                                        <div class="code-content">
+                                            <div class="code-line"><span class="keyword">const</span> developer = {</div>
+                                            <div class="code-line">  name: <span class="string">'Nafiya'</span>,</div>
+                                            <div class="code-line">  role: <span class="string">'Full Stack Dev'</span>,</div>
+                                            <div class="code-line">  skills: [<span class="string">'React'</span>, <span class="string">'Node'</span>]</div>
+                                            <div class="code-line">};</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="laptop-base"></div>
+                            </div>
+                        </div>
+
+                        <!-- Floating Achievement Cards -->
+                        <div class="floating-card card-1">
+                            <i class="fas fa-project-diagram"></i>
+                            <span>5+ Projects</span>
+                        </div>
+                        <div class="floating-card card-2">
+                            <i class="fas fa-clock"></i>
+                            <span>150+ Hours</span>
+                        </div>
+                        <div class="floating-card card-3">
+                            <i class="fas fa-code"></i>
+                            <span>MERN Stack</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title reveal">About Me</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-5 about-image reveal">
+                    <div class="about-img-wrapper">
+                        <div class="orbit-ring"></div>
+                        <div class="orbit-ring ring-2"></div>
+                        <div class="orbit-ring ring-3"></div>
+                        <img src="images/my pic.png" alt="Nafiya - Full Stack Developer" class="profile-img">
+                        <div class="floating-particles">
+                            <span class="particle"></span>
+                            <span class="particle"></span>
+                            <span class="particle"></span>
+                            <span class="particle"></span>
+                            <span class="particle"></span>
+                        </div>
+                        <div class="about-badge">
+                            <i class="fas fa-rocket me-2"></i>Aspiring Full Stack Developer
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7 about-content reveal">
+                    <h3 class="about-subtitle">Who I Am</h3>
+                    <p class="about-text">
+                        I am <strong>Nafiya</strong>, an aspiring Full Stack Developer from <strong>Kerala, India</strong>. I am currently pursuing <strong>BCA</strong> and actively building my skills in Full Stack Development.
+                    </p>
+                    <p class="about-text">
+                        I have an academic background in <strong>Bio Science</strong> and have also completed <strong>Islamic studies at Ma'din Academy</strong>. This unique combination of scientific thinking and spiritual education has shaped my analytical and problem-solving approach.
+                    </p>
+                    <p class="about-text">
+                        I enjoy creating <strong>modern web applications</strong>, solving complex problems, and continuously improving my technical skills. My journey in web development is driven by a passion for learning and a commitment to excellence.
+                    </p>
+                    
+                    <!-- Stats Cards -->
+                    <div class="stats-grid">
+                        <div class="stat-card reveal">
+                            <div class="stat-icon">
+                                <i class="fas fa-project-diagram"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h4 class="stat-number">5+</h4>
+                                <p class="stat-label">Projects Completed</p>
+                            </div>
+                        </div>
+                        <div class="stat-card reveal">
+                            <div class="stat-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h4 class="stat-number">150+</h4>
+                                <p class="stat-label">Coding Hours</p>
+                            </div>
+                        </div>
+                        <div class="stat-card reveal">
+                            <div class="stat-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h4 class="stat-number">8+</h4>
+                                <p class="stat-label">Technologies Learned</p>
+                            </div>
+                        </div>
+                        <div class="stat-card reveal">
+                            <div class="stat-icon">
+                                <i class="fas fa-layer-group"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h4 class="stat-number">MERN</h4>
+                                <p class="stat-label">Stack Learner</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section section-padding">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title reveal">Skills & Technologies</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="row mb-5">
+                <div class="col-12">
+                    <h3 class="skills-category-title reveal">Current Skills</h3>
+                </div>
+            </div>
+            <div class="row g-4 mb-5">
+                <div class="col-md-4 col-sm-6 reveal">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <h4 class="skill-name">HTML5</h4>
+                        <p class="skill-level">Advanced</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 reveal">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                        <h4 class="skill-name">CSS3</h4>
+                        <p class="skill-level">Advanced</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 reveal">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fab fa-bootstrap"></i>
+                        </div>
+                        <h4 class="skill-name">Bootstrap</h4>
+                        <p class="skill-level">Advanced</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 reveal">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fab fa-js"></i>
+                        </div>
+                        <h4 class="skill-name">JavaScript</h4>
+                        <p class="skill-level">Intermediate</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 reveal">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fab fa-git-alt"></i>
+                        </div>
+                        <h4 class="skill-name">Git</h4>
+                        <p class="skill-level">Intermediate</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 reveal">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <h4 class="skill-name">GitHub</h4>
+                        <p class="skill-level">Intermediate</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-12">
+                    <h3 class="skills-category-title reveal">Currently Learning</h3>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4 col-sm-6 reveal">
+                    <div class="skill-card learning">
+                        <div class="skill-icon">
+                            <i class="fab fa-react"></i>
+                        </div>
+                        <h4 class="skill-name">React</h4>
+                        <p class="skill-level">Learning</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 reveal">
+                    <div class="skill-card learning">
+                        <div class="skill-icon">
+                            <i class="fab fa-node-js"></i>
+                        </div>
+                        <h4 class="skill-name">Node.js</h4>
+                        <p class="skill-level">Learning</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 reveal">
+                    <div class="skill-card learning">
+                        <div class="skill-icon">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h4 class="skill-name">Express.js</h4>
+                        <p class="skill-level">Learning</p>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 reveal">
+                    <div class="skill-card learning">
+                        <div class="skill-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h4 class="skill-name">MongoDB</h4>
+                        <p class="skill-level">Learning</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education-section section-padding">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title reveal">Education</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023 - Present</div>
+                        <h3 class="timeline-title">Bachelor of Computer Applications (BCA)</h3>
+                        <p class="timeline-subtitle">Pursuing</p>
+                        <p class="timeline-description">
+                            Currently pursuing BCA with a focus on computer applications, programming, and software development.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2021 - 2023</div>
+                        <h3 class="timeline-title">Higher Secondary Education (+2)</h3>
+                        <p class="timeline-subtitle">Bio Science</p>
+                        <p class="timeline-description">
+                            Completed higher secondary education with Bio Science stream.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2019 - 2021</div>
+                        <h3 class="timeline-title">Secondary Education (SSLC)</h3>
+                        <p class="timeline-subtitle">Completed</p>
+                        <p class="timeline-description">
+                            Successfully completed secondary education with excellent academic performance.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2022 - 2023</div>
+                        <h3 class="timeline-title">Ma'din Academy</h3>
+                        <p class="timeline-subtitle">Islamic Studies</p>
+                        <p class="timeline-description">
+                            Completed Islamic studies at Ma'din Academy.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023 - Present</div>
+                        <h3 class="timeline-title">Full Stack Development Training</h3>
+                        <p class="timeline-subtitle">Professional Training</p>
+                        <p class="timeline-description">
+                            Undergoing comprehensive Full Stack Development training.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Project Section -->
+    <section id="projects" class="projects-section section-padding">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title reveal">Featured Project</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <!-- Featured Project - RestaurantPro -->
+            <div class="featured-project reveal">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6 order-lg-1 order-2">
+                        <div class="featured-project-content">
+                            <div class="project-badge">
+                                <i class="fas fa-star me-2"></i>Featured Full Stack Project
+                            </div>
+                            <h3 class="project-title">RestaurantPro</h3>
+                            <p class="project-description">
+                                A modern MERN Stack restaurant management system built using React, Node.js, Express.js, MongoDB, Bootstrap, Axios, React Router DOM and JWT Authentication. This comprehensive solution streamlines restaurant operations with features like menu management, order tracking, and user authentication.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span class="tech-badge">React</span>
+                                <span class="tech-badge">Node.js</span>
+                                <span class="tech-badge">Express.js</span>
+                                <span class="tech-badge">MongoDB</span>
+                                <span class="tech-badge">Bootstrap</span>
+                                <span class="tech-badge">JWT</span>
+                            </div>
+                            <div class="project-buttons">
+                                <a href="https://github.com/Nafiya-msn/RestaurantPro" target="_blank" rel="noopener noreferrer" class="btn btn-github">
+                                    <i class="fab fa-github me-2"></i>GitHub Repository
+                                </a>
+                                <a href="https://restaurant-pro-fiya.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-demo">
+                                    <i class="fas fa-external-link-alt me-2"></i>Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 order-lg-2 order-1">
+                        <div class="featured-project-image">
+                            <div class="project-placeholder-illustration">
+                                <div class="illustration-icon">
+                                    <i class="fas fa-laptop-code"></i>
+                                </div>
+                                <div class="illustration-content">
+                                    <div class="illustration-title">RestaurantPro</div>
+                                    <div class="illustration-subtitle">Full Stack Application</div>
+                                </div>
+                                <div class="illustration-badges">
+                                    <span class="illustration-badge">React</span>
+                                    <span class="illustration-badge">Node.js</span>
+                                    <span class="illustration-badge">MongoDB</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Other Projects -->
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title reveal">Other Projects</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: Employee Management System -->
+                <div class="project-card reveal">
+                    <div class="project-card-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-users"></i>
+                        </div>
+                    </div>
+                    <div class="project-card-content">
+                        <h4 class="project-card-title">Employee Management System</h4>
+                        <p class="project-card-description">
+                            A comprehensive system for managing employee records, attendance, and performance tracking.
+                        </p>
+                        <div class="project-card-tech">
+                            <span class="tech-badge-small">HTML</span>
+                            <span class="tech-badge-small">CSS</span>
+                            <span class="tech-badge-small">JavaScript</span>
+                        </div>
+                            <div class="project-card-buttons">
+                                <a href="https://github.com/Nafiya-msn" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-github"><i class="fab fa-github me-1"></i>GitHub</a>
+                                <a href="#" class="btn btn-sm btn-demo"><i class="fas fa-external-link-alt me-1"></i>Demo</a>
+                            </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: To-Do Application -->
+                <div class="project-card reveal">
+                    <div class="project-card-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                    </div>
+                    <div class="project-card-content">
+                        <h4 class="project-card-title">To-Do Application</h4>
+                        <p class="project-card-description">
+                            A feature-rich task management application with drag-and-drop functionality and local storage.
+                        </p>
+                        <div class="project-card-tech">
+                            <span class="tech-badge-small">HTML</span>
+                            <span class="tech-badge-small">CSS</span>
+                            <span class="tech-badge-small">JavaScript</span>
+                        </div>
+                            <div class="project-card-buttons">
+                                <a href="https://github.com/Nafiya-msn" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-github"><i class="fab fa-github me-1"></i>GitHub</a>
+                                <a href="#" class="btn btn-sm btn-demo"><i class="fas fa-external-link-alt me-1"></i>Demo</a>
+                            </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Minesweeper Game -->
+                <div class="project-card reveal">
+                    <div class="project-card-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-bomb"></i>
+                        </div>
+                    </div>
+                    <div class="project-card-content">
+                        <h4 class="project-card-title">Minesweeper Game</h4>
+                        <p class="project-card-description">
+                            A classic Minesweeper game implementation with smooth animations and interactive gameplay.
+                        </p>
+                        <div class="project-card-tech">
+                            <span class="tech-badge-small">HTML</span>
+                            <span class="tech-badge-small">CSS</span>
+                            <span class="tech-badge-small">JavaScript</span>
+                        </div>
+                            <div class="project-card-buttons">
+                                <a href="https://github.com/Nafiya-msn" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-github"><i class="fab fa-github me-1"></i>GitHub</a>
+                                <a href="#" class="btn btn-sm btn-demo"><i class="fas fa-external-link-alt me-1"></i>Demo</a>
+                            </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Islamic Products Website -->
+                <div class="project-card reveal">
+                    <div class="project-card-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-mosque"></i>
+                        </div>
+                    </div>
+                    <div class="project-card-content">
+                        <h4 class="project-card-title">Islamic Products Website</h4>
+                        <p class="project-card-description">
+                            An e-commerce website showcasing Islamic products with modern design and user-friendly interface.
+                        </p>
+                        <div class="project-card-tech">
+                            <span class="tech-badge-small">HTML</span>
+                            <span class="tech-badge-small">CSS</span>
+                            <span class="tech-badge-small">Bootstrap</span>
+                        </div>
+                            <div class="project-card-buttons">
+                                <a href="https://github.com/Nafiya-msn" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-github"><i class="fab fa-github me-1"></i>GitHub</a>
+                                <a href="#" class="btn btn-sm btn-demo"><i class="fas fa-external-link-alt me-1"></i>Demo</a>
+                            </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume-section section-padding">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title reveal">Download Resume</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8 reveal">
+                    <div class="resume-card">
+                        <div class="resume-icon">
+                            <i class="fas fa-file-pdf"></i>
+                        </div>
+                        <h3 class="resume-title">Nafiya_Resume.pdf</h3>
+                        <p class="resume-description">
+                            Download my complete resume to learn more about my skills, experience, and qualifications.
+                        </p>
+                        <div class="resume-features">
+                            <div class="resume-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Complete Work History</span>
+                            </div>
+                            <div class="resume-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Skills & Technologies</span>
+                            </div>
+                            <div class="resume-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Project Details</span>
+                            </div>
+                            <div class="resume-feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Contact Information</span>
+                            </div>
+                        </div>
+                        <a href="assets/resume.pdf" download="Nafiya_Resume.pdf" class="btn btn-resume">
+                            <i class="fas fa-download me-2"></i>Download Resume
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title reveal">Get In Touch</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="row g-5">
+                <div class="col-lg-5 reveal">
+                    <div class="contact-info">
+                        <h3 class="contact-info-title">Let's Connect</h3>
+                        <p class="contact-info-description">
+                            I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.
+                        </p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Email</h4>
+                                    <a href="mailto:nafianas98@gmail.com">nafianas98@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Phone</h4>
+                                    <a href="tel:+917994262191">+91 7994262191</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Location</h4>
+                                    <p>Thrissur, Kerala, India</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>LinkedIn</h4>
+                                    <a href="https://www.linkedin.com/in/nafiya-nafi-8144b1383" target="_blank" rel="noopener noreferrer">
+                                        linkedin.com/in/nafiya-nafi-8144b1383
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-social">
+                            <a href="https://github.com/Nafiya-msn" target="_blank" rel="noopener noreferrer" class="social-btn">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/nafiya-nafi-8144b1383" target="_blank" rel="noopener noreferrer" class="social-btn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="mailto:nafianas98@gmail.com" class="social-btn">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7 reveal">
+                    <div class="contact-form-wrapper">
+                        <form id="contactForm" class="contact-form">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="name" class="form-label">Your Name</label>
+                                        <input type="text" class="form-control" id="name" name="name" placeholder="John Doe" required>
+                                        <div class="error-message" id="nameError"></div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="email" class="form-label">Your Email</label>
+                                        <input type="email" class="form-control" id="email" name="email" placeholder="john@example.com" required>
+                                        <div class="error-message" id="emailError"></div>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-group">
+                                        <label for="subject" class="form-label">Subject</label>
+                                        <input type="text" class="form-control" id="subject" name="subject" placeholder="Project Collaboration" required>
+                                        <div class="error-message" id="subjectError"></div>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-group">
+                                        <label for="message" class="form-label">Your Message</label>
+                                        <textarea class="form-control" id="message" name="message" rows="6" placeholder="Tell me about your project..." required></textarea>
+                                        <div class="error-message" id="messageError"></div>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-submit">
+                                        <span>Send Message</span>
+                                        <i class="fas fa-paper-plane ms-2"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-social">
+                    <a href="https://github.com/Nafiya-msn" target="_blank" rel="noopener noreferrer" class="footer-social-icon">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/nafiya-nafi-8144b1383" target="_blank" rel="noopener noreferrer" class="footer-social-icon">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:nafianas98@gmail.com" class="footer-social-icon">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+                <p class="footer-text">
+                    &copy; 2024 <span class="brand-highlight">NAFI DEV</span>. All Rights Reserved. Designed & Built with <i class="fas fa-heart"></i> by Nafiya
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

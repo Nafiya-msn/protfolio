@@ -326,4 +326,4 @@ xdg-open index.html  # Linux
 
 ---
 
-*This premium portfolio showcases professional web development skills with modern animations and a futuristic dark theme. Perfect for job applications, LinkedIn, GitHub, and resume sharing.*
+*This premium portfolio showcases professional web development skills with modern animations and a futuristic dark theme. Perfect for job applications, LinkedIn, GitHub, and resume sharing.*"# my-protfolio" 
